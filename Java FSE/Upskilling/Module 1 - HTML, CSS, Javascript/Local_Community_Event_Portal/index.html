@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Local Community Event Portal</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="styles.css">
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="help.html" target="_blank">Help</a></li>
+    </ul>
+    </nav>
+    <main>
+        <h1>Welcome to Community Events Portal</h1>
+        <p>This portal helps residents register for events and access community services.</p>
+    <section id="home">
+<div id="welcomeBanner">
+    Welcome! You are successfully logged in.
+
+    <span class="special-offer">
+        Special Offer: Get 20% off on event registration!
+    </span>
+</div>
+<div id="mainHeader">
+    Community Event Updates
+</div>
+
+<div class="eventCard">
+    <h2>Sports Day</h2>
+    <p>Annual sports activities for all residents.</p>
+</div>
+
+<div class="eventCard">
+    <h2>Book Fair</h2>
+    <p>Explore books from different publishers.</p>
+</div>
+
+<h3>Important Notice</h3>
+<p>Register before the event deadline.</p>
+<p class="highlight">
+    Register now for the Dev Cultural Fest.
+</p>
+<p class="highlight">
+    Limited seats available for the Sports Championship.
+</p>
+<p class="hidden">This text is hidden but space is reserved.</p>
+
+<p class="none">This text is completely removed from the page.</p>
+<section id="gallery">
+
+    <h2>Community Event Gallery</h2>
+
+    <table border="1">
+
+        <tr>
+            <td align="center">
+                <img src="images/event1.jpg"
+                     alt="Sports Day"
+                     title="Sports Day"
+                     class="gallery">
+                <p><b>Sports Day</b></p>
+            </td>
+
+            <td align="center">
+                <img src="images/event2.jpg"
+                     alt="Tree Plantation"
+                     title="Tree Plantation"
+                     class="gallery">
+                <p><b>Tree Plantation</b></p>
+            </td>
+
+            <td align="center">
+                <img src="images/event3.jpg"
+                     alt="Health Camp"
+                     title="Health Camp"
+                     class="gallery">
+                <p><b>Health Camp</b></p>
+            </td>
+        </tr>
+
+        <tr>
+            <td align="center">
+                <img src="images/event4.jpg"
+                     alt="Food Festival"
+                     title="Food Festival"
+                     class="gallery">
+                <p><b>Food Festival</b></p>
+            </td>
+
+            <td align="center">
+                <img src="images/event5.jpg"
+                     alt="Book Fair"
+                     title="Book Fair"
+                     class="gallery">
+                <p><b>Book Fair</b></p>
+            </td>
+
+            <td align="center">
+                <img src="images/event6.jpg"
+                     alt="Cultural Program"
+                     title="Cultural Program"
+                     class="gallery">
+                <p><b>Cultural Program</b></p>
+            </td>
+        </tr>
+
+    </table>
+    </section>
+    <h2>Event Schedule</h2>
+
+<table>
+    <tr>
+        <th>Event</th>
+        <th>Date</th>
+    </tr>
+
+    <tr>
+        <td>Sports Day</td>
+        <td>10 June</td>
+    </tr>
+
+    <tr>
+        <td>Book Fair</td>
+        <td>15 June</td>
+    </tr>
+
+    <tr>
+        <td>Health Camp</td>
+        <td>20 June</td>
+    </tr>
+</table>
+
+    <section id="events">
+        <h2>Events</h2>
+        <p>Annual Cultural Fest, Health Camp, and Sports Meet.</p>
+    </section>
+
+<section id="registration">
+
+    <h2>Event Registration & Filter</h2>
+
+    <!-- Event Filter -->
+    <div class="filterSection">
+    <label>Filter Events:</label>
+
+    <select id="categoryFilter">
+        <option value="All">All</option>
+        <option value="Music">Music</option>
+        <option value="Sports">Sports</option>
+        <option value="Workshop">Workshop</option>
+    </select>
+
+    <br><br>
+
+    <input type="text"
+           id="searchBox"
+           placeholder="Search Event">
+
+    <br><br>
+    </div>
+    <h3>Available Events</h3>
+    <div id="eventContainer"></div>
+
+    <hr><br>
+
+    <!-- Registration Form -->
+
+    <form id="registrationForm">
+
+    <input type="text" name="username" placeholder="Enter your name" required autofocus>
+
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<input type="date" name="eventDate" required>
+
+<select name="eventType" required> 
+            <option value="">Select Event</option>
+            <option>Music Night</option>
+            <option>Sports Day</option>
+            <option>Baking Workshop</option>
+        </select>
+
+        <br><br>
+
+        Message:
+        <textarea placeholder="Enter your message"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <br><br>
+
+        <output id="msg"></output>
+
+    </form>
+
+    <p id="status"></p>
+
+    <div id="loading">Loading Events...</div>
+
+</section>
+<h2>Community Bulletin</h2>
+
+<div class="news">
+    The Community Event Portal helps residents stay informed about local
+    activities. Sports Day, Book Fair, Health Camp, and Cultural Programs
+    are organized throughout the year. Residents can register online,
+    participate in events, and stay connected with community updates.
+    Volunteers are welcome to support various activities and contribute
+    to the success of community programs.
+</div>
+<section id="contact">
+        <h2>Contact</h2>
+        <p>Email: support@events.com</p>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 City Council</p>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>
